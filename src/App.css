@@ -1,0 +1,282 @@
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px;
+    background-color: #F8F9F5;
+}
+
+/* Brand section */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+}
+
+.brand-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.brand-info h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: #17221D;
+}
+
+
+/* Status badge */
+.status {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    background-color: #D1E5D6;
+    color: #174B36;
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status img {
+    width: 13px;
+    height: 13px;
+    object-fit: contain;
+}
+
+body {
+    background-color: #F9FAF6;
+}
+/* Main */
+
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    padding: 20px;
+    border: 1px solid #C8C5D5;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+/* Heading */
+
+.timer-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.timer-heading h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.timer-heading span {
+    font-size: 13px;
+    color: #47534D;
+}
+
+/* Timer display */
+
+.timer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+    background-color: #F0F1ED;
+    border: 1px solid #D1D3CD;
+}
+
+.timer-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timer-display h1 {
+    font-size: 36px;
+}
+
+.timer-display span {
+    font-size: 13px;
+    color: #555;
+}
+
+.sign-btn {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid #D1D3CD;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Minute selection */
+
+.mins-chip {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.mins-chip button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #D1D3CD;
+    border-radius: 25px;
+    background-color: #F8F9F5;
+    cursor: pointer;
+}
+
+.mins-chip .active {
+    background-color: #174B36;
+    color: white;
+}
+
+/* Start button */
+
+#start-focus {
+    width: 100%;
+    padding: 14px;
+
+    background-color: #174B36;
+    color: white;
+
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Blocked-websites */
+
+.blocked-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 20px;
+
+    border: 1px solid #C8C5D5;
+    border-radius: 18px;
+
+    margin-top: 20px;
+}
+
+/* Heading */
+
+.blocked-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blocked-heading h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.blocked-heading span {
+    font-family: monospace;
+    font-size: 14px;
+}
+
+/* Add website */
+
+.add-website {
+    display: flex;
+    gap: 10px;
+}
+
+.add-website input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+
+    border: 1px solid #D1D3CD;
+    background: white;
+    font-size: 14px;
+}
+
+.add-website button {
+    padding: 10px 15px;
+    border: 1px solid #D1D3CD;
+
+    background: #F0F1ED;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Website list */
+
+.website-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.website-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 14px;
+
+    background: #F0F1ED;
+    border: 1px solid #D1D3CD;
+}
+
+.website-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 27px;
+    height: 27px;
+
+    background: #E5E7E2;
+    border-radius: 7px;
+    color: #46514A;
+}
+
+.website-name {
+    flex: 1;
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.remove-btn {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+    color: #46514A;
+}
+
+/* Description */
+
+.blocked-description {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555E58;
+}
+
+

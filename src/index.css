@@ -1,0 +1,16 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 450px;
+    min-height: 500px;
+    max-height: 600px;
+    margin: 10 20;
+    overflow-y: auto;
+    background-color: #F9FAF6;
+}
+
+#root {
+    width: 100%;
+}
